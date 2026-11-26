@@ -12,11 +12,15 @@ public class Matematicas {
         return fibonacci(n - 1) + fibonacci(n - 2);
     }
 
-    public static int maximoComunDivisor(int a, int b) {
+   /**
+ * Calcula el máximo común divisor de dos números
+ * mediante el algoritmo de Euclides recursivo.
+ */
+public static int maximoComunDivisor(int a, int b) {
     if (b == 0) {
         return a;
     }
     return maximoComunDivisor(b, a % b);
 }
-    
 }
+    
