@@ -13,11 +13,10 @@ public class Matematicas {
     }
 
     public static int maximoComunDivisor(int a, int b) {
-        while (b != 0) {
-            int temporal = b;
-            b = a % b;
-            a = temporal;
-        }
+    if (b == 0) {
         return a;
     }
+    return maximoComunDivisor(b, a % b);
+}
+    
 }
